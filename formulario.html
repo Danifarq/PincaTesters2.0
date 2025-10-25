@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Los Pinca Testers V2</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Los Pinca Testers V2</div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="calidad.html">CALIDAD DEL SOFTWARE</a></li>
+                <li><a href="procesos.html">PROCESOS DE DESARROLLO</a></li>
+                <li><a href="metodologias.html">METODOLOGIAS</a></li>
+                <li><a href="recursos.html">RECURSOS</a></li>
+                <li><a href="acerca-de.html">SOBRE NOSOTROS</a></li>
+                <li><a href="formulario.html">FORMULARIO</a></li>
+                <li><a href="herramientas.html">HERRAMIENTAS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="section">
+            <h2 class="section-title"><i class="fas fa-envelope"></i> Contáctanos</h2>
+            <p>Si tenés dudas, sugerencias o querés enviarnos tu feedback sobre el sitio, completá el siguiente formulario. Te responderemos a la brevedad.</p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu consulta o comentario..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                <p id="resultado" class="resultado"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/formulario.js"></script>
+</body>
+
+</html>

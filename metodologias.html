@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrum - Los Pinca Testers V2</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e2dae4;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display';
+            color: #000000;
+        }
+
+        .header {
+            background-color: #9784cc;
+            color: #000000;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ddd;
+        }
+
+        .nav-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-list a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-list a:hover {
+            color: #4b4b6e;
+        }
+
+        .main-content {
+            max-width: 1200px;
+            margin: 1rem auto;
+            padding: 0 1rem;
+        }
+
+        .section {
+            padding: 3rem 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #4b4b6e;
+            text-align: center;
+        }
+
+        p,
+        li {
+            color: #222;
+            font-size: 1rem;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 2rem;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s ease;
+            box-shadow: 10px 10px 20px rgba(171, 27, 255, 0.2);
+        }
+
+        /* ✅ Imágenes centradas y ajustadas */
+        .responsive-img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 1rem auto;
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            max-height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Los Pinca Testers V2</div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="calidad.html">CALIDAD DEL SOFTWARE</a></li>
+                <li><a href="procesos.html">PROCESOS DE DESARROLLO</a></li>
+                <li><a href="metodologias.html">METODOLOGIAS</a></li>
+                <li><a href="recursos.html">RECURSOS</a></li>
+                <li><a href="acerca-de.html">SOBRE NOSOTROS</a></li>
+                <li><a href="formulario.html">FORMULARIO</a></li>
+                <li><a href="herramientas.html">HERRAMIENTAS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="section card">
+            <h2 class="section-title">Metodología SCRUM</h2>
+
+            <p>Scrum es una <strong>metodología ágil</strong> utilizada para gestionar proyectos complejos mediante un enfoque iterativo e incremental. Su objetivo es entregar valor de forma continua y adaptarse rápidamente a los cambios.</p>
+
+            <h3>Roles en Scrum</h3>
+            <ul>
+                <li><strong>Product Owner:</strong> Define las prioridades, representa al cliente y gestiona el <em>Product Backlog</em>.</li>
+                <li><strong>Scrum Master:</strong> Facilita el proceso, asegura que se sigan las prácticas de Scrum y elimina obstáculos.</li>
+                <li><strong>Development Team:</strong> Equipo de trabajo multidisciplinario que realiza el desarrollo técnico y se autoorganiza.</li>
+            </ul>
+
+            <h3>Artefactos Scrum</h3>
+            <ul>
+                <li><strong>Product Backlog:</strong> Lista priorizada de funcionalidades o tareas pendientes.</li>
+                <li><strong>Sprint Backlog:</strong> Conjunto de tareas seleccionadas para completarse durante el sprint actual.</li>
+                <li><strong>Incremento:</strong> Resultado funcional que el equipo entrega al final de cada sprint.</li>
+            </ul>
+
+            <h3>Eventos de Scrum</h3>
+            <ul>
+                <li><strong>Sprint:</strong> Ciclo de trabajo de 2 a 4 semanas donde se desarrolla un incremento del producto.</li>
+                <li><strong>Daily Scrum:</strong> Reunión diaria de 15 minutos donde cada miembro comenta su progreso y obstáculos.</li>
+                <li><strong>Sprint Review:</strong> Revisión final donde el equipo muestra el incremento completado y recibe feedback.</li>
+                <li><strong>Sprint Retrospective:</strong> Reunión para analizar lo que se hizo bien, mal y cómo mejorar el próximo sprint.</li>
+            </ul>
+
+            <h3>Ventajas de Scrum</h3>
+            <ul>
+                <li>Alta adaptabilidad ante cambios del entorno.</li>
+                <li>Promueve la comunicación constante y la colaboración.</li>
+                <li>Entrega continua de valor y productos funcionales.</li>
+                <li>Fomenta la autoorganización y la mejora continua.</li>
+            </ul>
+
+            <img src="img/flujoscrum.webp" alt="Diagrama de Scrum" class="responsive-img">
+        </section>
+    </main>
+
+</body>
+
+</html>

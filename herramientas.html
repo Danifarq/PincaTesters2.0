@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herramientas Interactivas - Los Pinca Testers V2</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">Los Pinca Testers V2</div>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="calidad.html">CALIDAD DEL SOFTWARE</a></li>
+        <li><a href="procesos.html">PROCESOS DE DESARROLLO</a></li>
+        <li><a href="metodologias.html">METODOLOGIAS</a></li>
+        <li><a href="recursos.html">RECURSOS</a></li>
+        <li><a href="acerca-de.html">SOBRE NOSOTROS</a></li>
+        <li><a href="formulario.html">FORMULARIO</a></li>
+        <li><a href="herramientas.html">HERRAMIENTAS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content fade-in">
+    <!-- Sección Comparador -->
+    <section class="section card">
+      <h2 class="section-title"><i class="fas fa-chart-bar"></i> Comparador de Metodologías (US-18)</h2>
+      <p>Seleccioná dos o más metodologías y compará sus características clave.</p>
+
+      <div class="comparador">
+        <label for="metodologias">Elegí metodologías:</label>
+        <select id="metodologias" multiple>
+          <option value="Scrum">Scrum</option>
+          <option value="Kanban">Kanban</option>
+          <option value="XP">Extreme Programming (XP)</option>
+          <option value="Cascada">Cascada</option>
+          <option value="VModel">Modelo en V</option>
+        </select>
+        <button id="btnComparar" class="btn-enviar">Comparar</button>
+      </div>
+
+      <div class="tabla-wrapper">
+        <table id="tablaComparativa" class="comparativa">
+          <thead>
+            <tr>
+              <th>Metodología</th>
+              <th>Enfoque</th>
+              <th>Iteraciones</th>
+              <th>Flexibilidad</th>
+              <th>Roles Clave</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Contenido dinámico -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Sección Encuesta -->
+    <section class="section card">
+      <h2 class="section-title"><i class="fas fa-poll"></i> Encuesta de Preferencias Metodológicas (US-19)</h2>
+      <p>Respondé estas preguntas y obtené una sugerencia de metodología para tu proyecto.</p>
+
+      <form id="encuestaForm" class="contact-form">
+        <div class="form-group">
+          <label>¿El proyecto tiene requisitos cambiantes frecuentemente?</label>
+          <select id="cambios">
+            <option value="">Seleccionar</option>
+            <option value="alta">Sí, frecuentemente</option>
+            <option value="media">Algunas veces</option>
+            <option value="baja">No, son estables</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>¿El equipo es pequeño y autoorganizado?</label>
+          <select id="equipo">
+            <option value="">Seleccionar</option>
+            <option value="si">Sí</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>¿El proyecto requiere entregas rápidas e iterativas?</label>
+          <select id="entregas">
+            <option value="">Seleccionar</option>
+            <option value="si">Sí</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-enviar">Obtener Sugerencia</button>
+        <p id="sugerencia" class="resultado"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/herramientas.js"></script>
+</body>
+
+</html>

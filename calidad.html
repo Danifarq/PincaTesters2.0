@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas de Gestión de Calidad - Calidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Los Pinca Testers V2</div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="calidad.html">CALIDAD DEL SOFTWARE</a></li>
+                <li><a href="procesos.html">PROCESOS DE DESARROLLO</a></li>
+                <li><a href="metodologias.html">METODOLOGIAS</a></li>
+                <li><a href="recursos.html">RECURSOS</a></li>
+                <li><a href="acerca-de.html">SOBRE NOSOTROS</a></li>
+                <li><a href="formulario.html">FORMULARIO</a></li>
+                <li><a href="herramientas.html">HERRAMIENTAS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="calidad" class="section">
+            <h2 class="section-title">¿Qué es la Gestión de la Calidad del Software?</h2>
+            <p>La Gestión de la Calidad del Software (GCS) es el proceso de asegurar que un producto de software cumpla con los estándares de calidad definidos. Esto implica planificar, monitorear y mejorar la forma en que se desarrolla el software. Su objetivo
+                principal es prevenir errores y garantizar un producto final confiable, eficiente y seguro.</p>
+            <div class="card-container">
+                <div class="card full-width">
+                    <i class="fas fa-vial icon"></i>
+                    <h3>📘 Fundamentos de Calidad:</h3>
+                    <p>La calidad del software se define a través de varios atributos que determinan su valor y comportamiento. Los conceptos fundamentales son:</p>
+                    <h4>Calidad del Software</h4>
+                    <p>Un software de calidad debe ser:</p>
+                    <ul>
+                        <li>Confiable: funcionar sin fallas en diferentes condiciones.</li>
+                        <li>Eficiente: utilizar de manera óptima los recursos (tiempo de respuesta, memoria, etc.).</li>
+                        <li>Usable: fácil de aprender y utilizar por el usuario final.</li>
+                        <li>Mantenible: sencillo de modificar, corregir y actualizar.</li>
+                        <li>Portátil: capaz de funcionar en distintos entornos y plataformas.</li>
+                    </ul>
+                    <h4>Métricas de Calidad</h4>
+                    <p>Las métricas de calidad son indicadores que permiten medir objetivamente características del software. Algunas de las más utilizadas son:</p>
+                    <ul>
+                        <li>Corrección: número de defectos encontrados durante pruebas o uso.</li>
+                        <li>Fiabilidad: tiempo medio entre fallos (MTBF).</li>
+                        <li>Usabilidad: tiempo que tarda un usuario en aprender a usar el sistema.</li>
+                        <li>Eficiencia: tiempo de respuesta o consumo de recursos.</li>
+                        <li>Mantenibilidad: facilidad y costo de aplicar cambios.</li>
+                    </ul>
+                    <p>Estas métricas ayudan a evaluar la calidad del producto y a tomar decisiones para mejorar su desarrollo y mantenimiento.</p>
+                    <h4>Estándares Internacionales</h4>
+                    <p>📑ISO/IEC 9126</p>
+                    <p>Fue uno de los primeros estándares de calidad de software. Define un modelo basado en 6 características principales:</p>
+                    <ol>
+                        <li>Funcionalidad</li>
+                        <li>Fiabilidad</li>
+                        <li>Usabilidad</li>
+                        <li>Eficiencia</li>
+                        <li>Mantenibilidad</li>
+                        <li>Portabilidad</li>
+                    </ol>
+                    <p>Cada una se descompone en subcaracterísticas que permiten una evaluación más detallada</p>
+                    <h4>📑ISO/IEC 25000 (SQuaRE)</h4>
+                    <p>Es la evolución de la ISO 9126. Propone un marco más completo para la gestión de la calidad de software:</p>
+                    <ul>
+                        <li>Define requisitos de calidad.</li>
+                        <li>Establece métricas para evaluarla.</li>
+                        <li>Incluye guías para la medición y validación.</li>
+                    </ul>
+                    <p>Su objetivo es facilitar que las organizaciones desarrollen productos que cumplan con estándares reconocidos internacionalmente.</p>
+                </div>
+                <div class="card full-width">
+                    <i class="fas fa-cogs icon"></i>
+                    <h3>Herramientas de Calidad:</h3>
+                    <p>Para gestionar eficazmente la calidad, se utilizan diversas herramientas especializadas.</p>
+                    <h4>✅Herramientas de Gestión de Pruebas</h4>
+                    <p>Ayudan a organizar todo el proceso de testing:</p>
+                    <ul>
+                        <li>Creación de planes de prueba.</li>
+                        <li>Diseño de casos de prueba.</li>
+                        <li>Asignación de pruebas a testers.</li>
+                        <li>Ejecución de pruebas.</li>
+                        <li>Generación de informes de resultados.</li>
+                    </ul>
+                    <p>Ejemplos:
+                        <a href="https://www.gurock.com/testrail/">TestRail</a>,
+                        <a href="https://www.getxray.app/">Xray</a>,
+                        <a href="https://smartbear.com/test-management/zephyr/">Zephyr</a>
+                    </p>
+                    <h4>✅Herramientas de Seguimiento de Defectos (Bug Tracking)</h4>
+                    <p>Permiten registrar y dar seguimiento a errores encontrados durante pruebas o en producción.</p>
+                    <ul>
+                        <li>Descripción del error.</li>
+                        <li>Prioridad y criticidad.</li>
+                        <li>Estado (abierto, en progreso, resuelto).</li>
+                        <li>Responsable asignado.</li>
+                    </ul>
+                    <p>Ejemplos:
+                        <a href="https://www.atlassian.com/software/jira">Jira</a>,
+                        <a href="https://www.bugzilla.org/">Bugzilla</a>,
+                        <a href="https://www.redmine.org/">Redmine</a>
+                    </p>
+                    <h4>✅Herramientas de Análisis de Calidad de Código</h4>
+                    <p>Analizan automáticamente el código fuente para detectar:</p>
+                    <ul>
+                        <li>Errores potenciales.</li>
+                        <li>Vulnerabilidades de seguridad.</li>
+                        <li>Código duplicado o redundante.</li>
+                        <li>Malas prácticas de programación.</li>
+                    </ul>
+                    <p>Ejemplos:
+                        <a href="https://www.sonarsource.com/sonarqube/">SonarQube</a>,
+                        <a href="https://www.veracode.com/">Veracode</a>,
+                        <a href="https://checkstyle.sourceforge.io/">Checkstyle</a>
+                    </p>
+                </div>
+                <div class="card full-width">
+                    <i class="fas fa-check-double icon"></i>
+                    <h3>Técnicas de Aseguramiento de la Calidad:</h3>
+                    <p>El QA se apoya en diversas técnicas, siendo las pruebas de software la más fundamental.</p>
+                    <p><strong>Pruebas de Software (Software Testing):</strong> Consiste en ejecutar el software para verificar que funciona como se espera y para encontrar defectos.</p>
+                    <p><strong>Niveles de Pruebas:</strong></p>
+                    <ol>
+                        <li><strong>Pruebas Unitarias:</strong> Se prueba el componente más pequeño del código.</li>
+                        <li><strong>Pruebas de Integración:</strong> Se combinan unidades y se verifica que funcionen juntas.</li>
+                        <li><strong>Pruebas de Sistema:</strong> Se prueba la aplicación completa e integrada.</li>
+                        <li><strong>Pruebas de Aceptación (UAT):</strong> Realizadas por el cliente o usuarios finales.</li>
+                    </ol>
+                    <p><strong>Tipos y Técnicas de Pruebas:</strong></p>
+                    <ul>
+                        <li><strong>Pruebas Funcionales:</strong> Verifican qué hace el sistema.</li>
+                        <li><strong>Pruebas No Funcionales:</strong> Verifican cómo opera el sistema (rendimiento, usabilidad, seguridad).</li>
+                        <li><strong>Técnicas de Diseño:</strong>
+                            <ul>
+                                <li><strong>Caja Negra (Black-Box):</strong> Pruebas sin conocer el código interno.</li>
+                                <li><strong>Caja Blanca (White-Box):</strong> Pruebas conociendo la estructura del código.</li>
+                                <li><strong>Caja Gris (Gray-Box):</strong> Mezcla de ambas.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
